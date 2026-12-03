@@ -204,10 +204,12 @@ Nothing in this list is done yet. The repository stays private until a person co
 ## References
 
 1. Riviere, Rader, Thakor, "Adaptive canceling of physiological tremor for improved precision in
-   microsurgery", IEEE Trans. Biomed. Eng. 45(7), 1998: the WFLC equations. (From memory; not verified.)
+   microsurgery", IEEE Trans. Biomed. Eng. 45(7), 1998, pp. 839-846: the WFLC equations.
+   (Citation confirmed 2026-12-03. The equations were not compared with the paper.)
 2. W3C Audio EQ Cookbook (Working Group Note, 8 June 2021): biquad formulas.
 3. Bhatia et al., "Consensus Statement on the classification of tremors", Movement Disorders 33(1), 2018:
-   the 3 to 12 Hz tremor band. (From memory; not verified.)
+   pp. 75-87: the 3 to 12 Hz tremor band.
+   (Citation confirmed 2026-12-03. The band was not compared with the paper.)
 
 All data is synthetic. No real person, patient, or motion recording is used.
 
