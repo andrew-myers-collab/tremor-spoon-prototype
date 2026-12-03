@@ -4,6 +4,8 @@ and never for a person who has trouble swallowing. Ask a clinician about tremor 
 
 # tremor-spoon-prototype
 
+[![ci](https://github.com/andrew-myers-collab/tremor-spoon-prototype/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/tremor-spoon-prototype/actions/workflows/ci.yml)
+
 ## Problem
 
 Hand tremor makes it hard to keep food on a spoon. Active stabilizing spoons exist, but they cost a lot
