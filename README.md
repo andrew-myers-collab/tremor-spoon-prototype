@@ -170,7 +170,7 @@ The core files import only `math`, and a test checks this.
 
 ## Human verification status
 
-Nothing in this list is done yet. The repository stays private until a person completes it.
+Nothing in this list is done yet. No firmware in this repository has run on hardware.
 
 - [ ] Set the IMU constants; confirm angle and rate signs match the servo directions on a fixture.
 - [ ] Measure the real servo: step response tau, dead time, rate; update SERVO_* and re-run the demo.
